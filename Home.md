@@ -9,3 +9,5 @@ Below you can click the links to view their relative information:
 ## [Database Schema](https://github.com/lamtran415/Ballr/wiki/Database-Schema)
 
 ## [Wireframe](https://github.com/lamtran415/Ballr/wiki/Wireframe)
+
+## [Redux Store Shape](https://github.com/lamtran415/Ballr/wiki/Redux-Store-Shape)
