@@ -1,1 +1,11 @@
 Welcome to the Ballr wiki!
+
+Below you can click the links to view their relative information:
+
+## [Feature List](https://github.com/lamtran415/Ballr/wiki/Feature-List)
+
+## [User Stories](https://github.com/lamtran415/Ballr/wiki/User-Stories)
+
+## [Database Schema](https://github.com/lamtran415/Ballr/wiki/Database-Schema)
+
+## [Wireframe](https://github.com/lamtran415/Ballr/wiki/Wireframe)
