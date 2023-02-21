@@ -54,14 +54,14 @@
 ### Updating Product
 
 * As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
-  * When I'm on the /photos/:photoId
+  * When I'm on the `/photos/:photoId`
     * I can click "Edit" to make permanent changes to a Photo that I have posted.
       * I am able to fix any errors that I've previously made when I created the Photo
 
 ### Deleting Product
 
 * As a logged in user, I want to be able to delete my Photo by clicking a Delete button associated with the Photo.
-  * When I'm on the the /photos/:photoId
+  * When I'm on the `/photos/:photoId`
     * I can click "Delete" to permanently delete a Photo I have posted.
 
 ## Comments (full CRUD)
@@ -69,28 +69,28 @@
 ### Create Comments
 * As a logged in user, I want to be able to post new comments and reviews on a product listing.
   * When I'm on the `/photos/:photoId` page:
-    * I can write and submit a new comments.
-    * URL: /photos/:photoId/comments
+    * I can write and submit a new comment.
+    * URL: `/photos/:photoId/comments`
 
 ### View Comments
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Plants and its associated Comments/Reviews.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Plants and their associated Comments.
   * When I'm on the `/photos/:photoId` page:
     * I can view the content of the photo, as well as the associated comments and/or reviews
-    * URL: /photos/:photoId/comments
+    * URL: `/photos/:photoId/comments`
 
 
 ### Updating Comment
 
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button.
-  * When I'm on the /photos/:photoId page:
+* As a logged-in user, I want to be able to edit my comments by clicking an Edit button.
+  * When I'm on the `/photos/:photoId` page:
     * I can click "Edit" to make permanent changes to the comments I have posted.
-    * URL: /comments/:commentId page
+    * URL: `/comments/:commentId` page
 
 ### Deleting Comment
 
 * As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with the Photo.
-  * When I'm on the /photos/:photoId
+  * When I'm on the `/photos/:photoId`
     * I can click "Delete" to permanently delete a comment I have posted.
 
 
