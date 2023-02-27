@@ -4,7 +4,7 @@
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+    * I would like to be able to enter my first name, last name, email, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -33,32 +33,32 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to my Splash Page.
       * So that I can easily log out to keep my information secure.
 
 ## Photo Listing (full CRUD)
-### Create Product
+### Create Photo
 
 * As a logged in user, I want to be able to post a new Photo.
   * When I'm on the `/photos` page:
     * I can write and submit a new Photo.
 
-### Viewing Product
+### Viewing Photo
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Photos.
   * When I'm on the `/photos` page:
-* As a logged in _or_ logged out user, I want to be able to view a Plant.
+* As a logged in _or_ logged out user, I want to be able to view a Photo.
   * When I'm on the `/photo/:photoId` page:
     * I can view the content of the Photo
 
-### Updating Product
+### Updating Photo
 
-* As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
+* As a logged in user, I want to be able to edit my Photo by clicking an Edit button.
   * When I'm on the `/photos/:photoId`
     * I can click "Edit" to make permanent changes to a Photo that I have posted.
       * I am able to fix any errors that I've previously made when I created the Photo
 
-### Deleting Product
+### Deleting Photo
 
 * As a logged in user, I want to be able to delete my Photo by clicking a Delete button associated with the Photo.
   * When I'm on the `/photos/:photoId`
@@ -67,16 +67,16 @@
 ## Comments (full CRUD)
 
 ### Create Comments
-* As a logged in user, I want to be able to post new comments and reviews on a product listing.
+* As a logged in user, I want to be able to post new comments on a photo.
   * When I'm on the `/photos/:photoId` page:
     * I can write and submit a new comment.
     * URL: `/photos/:photoId/comments`
 
 ### View Comments
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Plants and their associated Comments.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most comments from a photo.
   * When I'm on the `/photos/:photoId` page:
-    * I can view the content of the photo, as well as the associated comments and/or reviews
+    * I can view the content of the photo, as well as the associated comments.
     * URL: `/photos/:photoId/comments`
 
 
