@@ -31,7 +31,7 @@
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged-in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to my Splash Page.
       * So that I can easily log out to keep my information secure.
@@ -39,7 +39,7 @@
 ## Photo Listing (full CRUD)
 ### Create Photo
 
-* As a logged in user, I want to be able to post a new Photo.
+* As a logged-in user, I want to be able to post a new Photo.
   * When I'm on the `/photos` page:
     * I can write and submit a new Photo.
 
@@ -53,21 +53,21 @@
 
 ### Updating Photo
 
-* As a logged in user, I want to be able to edit my Photo by clicking an Edit button.
+* As a logged-in user, I want to be able to edit my Photo by clicking an Edit button.
   * When I'm on the `/photos/:photoId`
     * I can click "Edit" to make permanent changes to a Photo that I have posted.
       * I am able to fix any errors that I've previously made when I created the Photo
 
 ### Deleting Photo
 
-* As a logged in user, I want to be able to delete my Photo by clicking a Delete button associated with the Photo.
+* As a logged-in user, I want to be able to delete my Photo by clicking a Delete button associated with the Photo.
   * When I'm on the `/photos/:photoId`
     * I can click "Delete" to permanently delete a Photo I have posted.
 
 ## Comments (full CRUD)
 
 ### Create Comments
-* As a logged in user, I want to be able to post new comments on a photo.
+* As a logged-in user, I want to be able to post new comments on a photo.
   * When I'm on the `/photos/:photoId` page:
     * I can write and submit a new comment.
     * URL: `/photos/:photoId/comments`
@@ -89,8 +89,53 @@
 
 ### Deleting Comment
 
-* As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with the Photo.
+* As a logged-in user, I want to be able to delete my comment by clicking a Delete button associated with the Photo.
   * When I'm on the `/photos/:photoId`
     * I can click "Delete" to permanently delete a comment I have posted.
 
+## Albums (full CRUD)
 
+### Create Album
+
+* As a logged-in user, I want to be able to post a new album on user's page.
+  * When I'm on the `/photos/users/:userId/albums` page:
+    * I can click on the New Album button and create an album while selecting the user's photos to add.
+
+### View Album
+
+* As a logged-in user, I want to be able to view the user's album with photos in it.
+  * When I'm on the `/photos/users/:userId/albums/:albumId` page:
+    * I can view the content of the album, as well as the associated photos.
+
+### Updating Album
+
+* As a logged-in user, I want to be able to edit my album by clicking the Edit logo button.
+  * When I'm on the `/photos/users/:userId/albums/:albumId` page:
+    * I can click "Edit" to make permanent changes to the album
+
+### Deleting Album
+
+* As a logged-in user, I want to be able to delete my album by clicking a Delete logo button associated with the Album.
+  * When I'm on the `/photos/users/:userId/albums/:albumId`
+    * I can click the Delete logo to permanently delete an album I have created.
+
+## Tags (full CRUD)
+
+### Create Tag
+* As a logged-in user, I want to be able to create a new tag on my own photos
+  * When I'm on the `/photos/:photoId` page:
+    * I can click on the tags field and enter a tag I would like to be associated with the photo
+
+### View Tag
+
+* As a logged-in user, I want to be able to view photos with tag
+  * When I'm on the `/photos/:photoId` page:
+    * I can hover over specific tags and click on it to bring me to the tags page
+  * When I'm on the `/photos/tags/:tagId` page:
+    * I can view all photos that are associated with the specific tag name
+
+### Deleting Tag
+
+* As a logged-in user, I want to be able to delete my own tags
+  * When I'm on the `/photos/:photoId` page:
+    * I can hover over the tag and click the "X" button to delete the tag associated with my own photo
