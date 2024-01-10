@@ -72,7 +72,7 @@ Ballr uses the following API routes to dynamically update the page to create a s
 * As a logged-in user, I want to be able to delete my album by clicking a Delete button.
   * `DELETE /api/photos/users/:userId/albums/:albumId`
 
-## Tags (partial CRUD)
+## Tags (Full CRUD)
 
 ### Create Tag
 
@@ -89,9 +89,26 @@ Ballr uses the following API routes to dynamically update the page to create a s
 * As a logged-in, I want to delete my tag by clicking the "X" button.
   * `GET /api/tags/:tagId`
 
-## Search (partial CRUD)
+## Search
 
 ### View Search
 
 * As a logged-in user, I want to search based on photo titles.
   * `POST /api/search/:query`
+
+## Favorites (Full CRUD)
+
+### Add Favorite
+
+* As a logged-in user, I want to add photo to favorites
+  * `POST /api/users/:userID/favorites`
+
+### View Favorites
+
+* As a logged-in user, I want to favorites of a user.
+  * `GET /api/users/:userID/favorites`
+
+### Delete Favorite
+
+* As a logged-in, I want to delete a photo from favorites
+  * `DELETE /api/users/:userID/favorites/:favoriteId`
