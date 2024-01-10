@@ -6,7 +6,8 @@ store = {
     id,
     email,
     first_name,
-    last_name
+    last_name,
+    Albums: [albums]
   },
   photos: {
     [photoId]: {
@@ -30,6 +31,22 @@ store = {
           last_name
         },
     }
-  }
+  },
+ albums: {
+    [albumId]: {
+        user_id,
+        name,
+        description,
+        User: {
+          first_name,
+          last_name
+        },
+        Photos: [photos],
+    },
+ tags: {
+    [tagId]: {
+        tag_name,
+        Photos: [photos]
+    }
 }
 ```
