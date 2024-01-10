@@ -22,8 +22,6 @@ Ballr, a Flickr clone, is a website for users to share sports photos with the co
 * Logged-in users can edit and delete their own comments.
 * All users can view comments on photos.
 
-# Future Implementations
-
 ## 4. Ballr Albums
 
 * Logged-in users can create an album and add their own photos to it
@@ -37,4 +35,4 @@ Ballr, a Flickr clone, is a website for users to share sports photos with the co
 ## Bonus Features
 
 * AWS Uploading
-* Download Pictures
+* Likes
