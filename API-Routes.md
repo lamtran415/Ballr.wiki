@@ -15,6 +15,8 @@ Ballr uses the following API routes to dynamically update the page to create a s
   * `GET /api/photos`
 * As a logged-in or logged-out user, I want to be able to view a Photo.
   * `GET /api/photos/:photoId`
+* As a logged-in or logged-out user, I want to be able to view my user photo page.
+  * `GET /api/photos/users/:userId`
 
 ### Updating Photo
 
@@ -47,3 +49,49 @@ Ballr uses the following API routes to dynamically update the page to create a s
 
 * As a logged-in user, I want to be able to delete my comment by clicking a Delete button associated with the Photo.
   * `DELETE /api/comments/:commentId`
+
+## Albums (full CRUD)
+
+### Create Album
+
+* As a logged-in user, I want to create a new album.
+  * `POST /api/photos/users/:userId/albums`
+
+### View Album
+
+* As a logged-in, I want to view my albums
+  * `GET /api/photos/users/:userId/albums/:albumId`
+
+### Updating Album
+
+* As a logged-in user, I want to be able to edit my album by clicking an Edit button.
+  * `PUT /api/photos/users/:userId/albums/:albumId`
+
+### Deleting Comment/Review
+
+* As a logged-in user, I want to be able to delete my album by clicking a Delete button.
+  * `DELETE /api/photos/users/:userId/albums/:albumId`
+
+## Tags (partial CRUD)
+
+### Create Tag
+
+* As a logged-in user, I want to create a new tag.
+  * `POST /api/tags`
+
+### View Tag
+
+* As a logged-in user, I want to view all tag photos.
+  * `GET /api/tags/:tagId`
+
+### Delete Tag
+
+* As a logged-in, I want to delete my tag by clicking the "X" button.
+  * `GET /api/tags/:tagId`
+
+## Search (partial CRUD)
+
+### View Search
+
+* As a logged-in user, I want to search based on photo titles.
+  * `POST /api/search/:query`
