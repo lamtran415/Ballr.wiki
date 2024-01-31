@@ -101,14 +101,14 @@ Ballr uses the following API routes to dynamically update the page to create a s
 ### Add Favorite
 
 * As a logged-in user, I want to add photo to favorites
-  * `POST /api/users/:userID/favorites`
+  * `POST /api/favorites/users/:userId`
 
 ### View Favorites
 
 * As a logged-in user, I want to favorites of a user.
-  * `GET /api/users/:userID/favorites`
+  * `GET /api/favorites/users/:userId`
 
 ### Delete Favorite
 
 * As a logged-in, I want to delete a photo from favorites
-  * `DELETE /api/users/:userID/favorites/:favoriteId`
+  * `DELETE /api/favorites/:favoriteId/users/:userId`
