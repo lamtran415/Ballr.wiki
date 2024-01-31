@@ -65,12 +65,12 @@ Ballr uses the following API routes to dynamically update the page to create a s
 ### Updating Album
 
 * As a logged-in user, I want to be able to edit my album by clicking an Edit button.
-  * `PUT /api/photos/users/:userId/albums/:albumId`
+  * `PUT /api/albums/:albumId`
 
-### Deleting Comment/Review
+### Deleting Album
 
 * As a logged-in user, I want to be able to delete my album by clicking a Delete button.
-  * `DELETE /api/photos/users/:userId/albums/:albumId`
+  * `DELETE /api/albums/:albumId`
 
 ## Tags (Full CRUD)
 
@@ -101,14 +101,14 @@ Ballr uses the following API routes to dynamically update the page to create a s
 ### Add Favorite
 
 * As a logged-in user, I want to add photo to favorites
-  * `POST /api/favorites/users/:userId`
+  * `POST /api/photos/users/:userId/favorites`
 
 ### View Favorites
 
 * As a logged-in user, I want to favorites of a user.
-  * `GET /api/favorites/users/:userId`
+  * `GET /api/photos/users/:userId/favorites`
 
 ### Delete Favorite
 
 * As a logged-in, I want to delete a photo from favorites
-  * `DELETE /api/favorites/:favoriteId/users/:userId`
+  * `DELETE /api/favorites/:favoriteId`
